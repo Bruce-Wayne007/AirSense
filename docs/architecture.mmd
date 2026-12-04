@@ -1,0 +1,26 @@
+flowchart LR
+    subgraph OFF["Offline pipeline (sandbox / CI, not deployed)"]
+        direction TB
+        A1["Open-Meteo CAMS air quality"] --> B["ingest.py"]
+        A2["Open-Meteo weather ERA5/IFS"] --> B
+        A3["OpenStreetMap + WorldPop"] --> B2["enrich_landuse.py"]
+        A4["calendar.yaml"] --> B
+        B2 --> C[("Postgres")]
+        B --> C
+        C --> D["features.py"]
+        D --> E["train.py LightGBM + baselines"]
+        E --> F["metrics.json / model_registry"]
+        E --> G["export_model.py trees to JSON"]
+        E --> H["predict.py forecasts + SHAP"]
+        H --> C
+        C --> I["SQL dump 21 MB gz"]
+    end
+    subgraph V["Vercel"]
+        direction TB
+        J["Cron 01:00 UTC /api/cron/refresh"] --> K[("Neon Postgres")]
+        L["Next.js 9 pages + 12 APIs"] --> K
+        M["Visitor browser"] --> L
+    end
+    G --> L
+    I --> K
+    J -->|"nowcast ingest + tree inference"| K

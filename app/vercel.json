@@ -1,0 +1,17 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nextjs",
+  "regions": ["bom1"],
+  "crons": [
+    {
+      "path": "/api/cron/refresh",
+      "schedule": "0 1 * * *"
+    }
+  ],
+  "functions": {
+    "src/app/api/cron/refresh/route.ts": {
+      "maxDuration": 300,
+      "memory": 1024
+    }
+  }
+}

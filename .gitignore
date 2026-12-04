@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Data (regenerate with the pipeline; the Neon dump lives in database/dumps)
+data/raw/*
+data/models/*.txt
+data/processed/*.log
+
+# Node / Next.js
+app/node_modules/
+app/.next/
+app/.env*.local
+.vercel
+
+# OS
+.DS_Store
+.env*

@@ -1,0 +1,173 @@
+erDiagram
+    CITIES ||--o{ AREAS : has
+    CITIES ||--o{ STATIONS : operates
+    AREAS ||--o{ STATIONS : hosts
+    AREAS ||--o{ AIR_READINGS : measured_at
+    STATIONS ||--o{ AIR_READINGS : reports
+    AREAS ||--o{ WEATHER : has
+    AREAS ||--o{ AREA_FEATURES : describes
+    AREAS ||--o{ FORECASTS : forecasts
+    AREAS ||--o{ AIR_READINGS_MONTHLY : rolls_up
+    CITIES ||--o{ CALENDAR_EVENTS : calendar
+    CITIES ||--o{ FIRE_EVENTS : fires
+    FORECASTS ||--o{ FORECAST_EXPLANATIONS : explains
+    MODEL_REGISTRY ||--o{ FORECASTS : produces
+    CITIES ||--o{ CITY_METRICS : scores
+    AREAS ||--o{ USER_REPORTS : reported_at
+    ADVICE_PROFILES }o--|| AIR_READINGS : "advice for category"
+
+    CITIES {
+        text city_id PK
+        text name
+        text state
+        double latitude
+        double longitude
+        text timezone
+        double_array bounding_box
+        int population
+        real data_quality_score
+        text status
+    }
+    AREAS {
+        serial area_id PK
+        text city_id FK
+        text name
+        double latitude
+        double longitude
+        text area_type
+    }
+    STATIONS {
+        text station_id PK
+        text city_id FK
+        int area_id FK
+        text name
+        double latitude
+        double longitude
+        text source
+        text kind
+    }
+    AIR_READINGS {
+        bigserial reading_id PK
+        text station_id FK
+        int area_id FK
+        timestamptz timestamp
+        real pm25
+        real pm10
+        real no2
+        real so2
+        real co
+        real o3
+        real aqi
+        text dominant_pollutant
+        text quality_flag
+        boolean is_estimated
+        text source
+    }
+    WEATHER {
+        bigserial id PK
+        int area_id FK
+        timestamptz timestamp
+        real temperature
+        real humidity
+        real wind_speed
+        real wind_dir
+        real rainfall
+        real pressure
+        real cloud_cover
+    }
+    AREA_FEATURES {
+        int area_id PK
+        real road_density
+        real traffic_index
+        real industrial_distance_km
+        real industrial_share_pct
+        real green_cover_pct
+        real population_density
+        text source
+    }
+    FORECASTS {
+        bigserial forecast_id PK
+        int area_id FK
+        timestamptz issued_at
+        timestamptz target_time
+        int horizon_hours
+        real predicted_aqi
+        real lower_bound
+        real upper_bound
+        real predicted_pm25
+        text category
+        text model_version FK
+        boolean is_stale
+    }
+    FORECAST_EXPLANATIONS {
+        bigint forecast_id PK
+        smallint rank PK
+        text driver_name
+        text plain_english_reason
+        real impact_value
+    }
+    MODEL_REGISTRY {
+        text model_version PK
+        text scope
+        text city_id
+        int horizon_hours
+        text algorithm
+        daterange trained_on
+        real mae
+        real rmse
+        real category_accuracy
+        text artifact_path
+        boolean is_active
+    }
+    CITY_METRICS {
+        text city_id PK
+        date metric_date PK
+        int horizon_hours PK
+        real mae
+        real rmse
+        real category_accuracy
+        real baseline_mae
+    }
+    CALENDAR_EVENTS {
+        serial event_id PK
+        date date
+        text city_id FK
+        text name
+        text type
+        real impact_weight
+    }
+    FIRE_EVENTS {
+        bigserial event_id PK
+        text city_id FK
+        timestamptz timestamp
+        double latitude
+        double longitude
+        real distance_km
+        real intensity
+    }
+    ADVICE_PROFILES {
+        text profile_id PK
+        text name
+        text description
+        jsonb advice_text
+        int sort_order
+    }
+    USER_REPORTS {
+        bigserial report_id PK
+        int area_id FK
+        timestamptz reported_at
+        int observed_aqi
+        text comment
+        real forecast_aqi
+        real error
+        text ip_hash
+    }
+    AIR_READINGS_MONTHLY {
+        int area_id PK
+        date month PK
+        real avg_aqi
+        real max_aqi
+        real p95_aqi
+        real avg_pm25
+        smallint days_covered
+    }

@@ -1,0 +1,728 @@
+delhi:
+  Rohini:
+    road_density: 5.1
+    traffic_index: 9.69
+    industrial_distance_km: 1.58
+    industrial_share_pct: 0.6
+    green_cover_pct: 1.5
+    population_density: 9466.5625
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 4
+    osm_area_km2: 27.0
+  Wazirpur:
+    road_density: 6.32
+    traffic_index: 10.45
+    industrial_distance_km: 1.04
+    industrial_share_pct: 4.5
+    green_cover_pct: 19.3
+    population_density: 23832.755859375
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 4
+    osm_area_km2: 27.0
+  Karol Bagh:
+    road_density: 8.05
+    traffic_index: 11.82
+    industrial_distance_km: 1.18
+    industrial_share_pct: 0.0
+    green_cover_pct: 6.5
+    population_density: 21377.001953125
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 4
+    osm_area_km2: 27.0
+  Connaught Place:
+    road_density: 8.59
+    traffic_index: 14.11
+    industrial_distance_km: 0.91
+    industrial_share_pct: 0.0
+    green_cover_pct: 11.2
+    population_density: 12045.13671875
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 4
+    osm_area_km2: 27.0
+  Mayur Vihar:
+    road_density: 6.69
+    traffic_index: 13.81
+    industrial_distance_km: 1.2
+    industrial_share_pct: 8.4
+    green_cover_pct: 15.0
+    population_density: 23063.80078125
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 4
+    osm_area_km2: 27.0
+  Lajpat Nagar:
+    road_density: 7.41
+    traffic_index: 14.52
+    industrial_distance_km: 1.39
+    industrial_share_pct: 1.0
+    green_cover_pct: 18.8
+    population_density: 11879.875
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 4
+    osm_area_km2: 27.0
+  Saket:
+    road_density: 4.49
+    traffic_index: 8.66
+    industrial_distance_km: 15.0
+    industrial_share_pct: 0.0
+    green_cover_pct: 42.7
+    population_density: 13074.43359375
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 4
+    osm_area_km2: 27.0
+  Dwarka:
+    road_density: 7.12
+    traffic_index: 11.24
+    industrial_distance_km: 15.0
+    industrial_share_pct: 0.0
+    green_cover_pct: 20.1
+    population_density: 12662.013671875
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 4
+    osm_area_km2: 27.0
+  Okhla:
+    road_density: 6.95
+    traffic_index: 13.19
+    industrial_distance_km: 0.61
+    industrial_share_pct: 8.8
+    green_cover_pct: 45.1
+    population_density: 15128.6669921875
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 4
+    osm_area_km2: 27.0
+mumbai:
+  Colaba:
+    road_density: 1.14
+    traffic_index: 1.97
+    industrial_distance_km: 0.37
+    industrial_share_pct: 0.7
+    green_cover_pct: 1.7
+    population_density: 14411.0517578125
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 1
+    osm_area_km2: 29.1
+  Worli:
+    road_density: 3.7
+    traffic_index: 10.14
+    industrial_distance_km: 0.28
+    industrial_share_pct: 4.6
+    green_cover_pct: 1.2
+    population_density: 23834.48046875
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 4
+    osm_area_km2: 29.1
+  Dadar:
+    road_density: 9.37
+    traffic_index: 23.9
+    industrial_distance_km: 0.67
+    industrial_share_pct: 14.4
+    green_cover_pct: 3.3
+    population_density: 15776.0849609375
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 4
+    osm_area_km2: 29.1
+  Bandra:
+    road_density: 5.68
+    traffic_index: 11.83
+    industrial_distance_km: 1.14
+    industrial_share_pct: 0.9
+    green_cover_pct: 2.4
+    population_density: 25748.0625
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 4
+    osm_area_km2: 29.1
+  Andheri:
+    road_density: 6.73
+    traffic_index: 13.42
+    industrial_distance_km: 0.1
+    industrial_share_pct: 6.9
+    green_cover_pct: 7.3
+    population_density: 30630.6484375
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 4
+    osm_area_km2: 29.1
+  Powai:
+    road_density: 4.22
+    traffic_index: 8.39
+    industrial_distance_km: 1.06
+    industrial_share_pct: 11.1
+    green_cover_pct: 21.4
+    population_density: 22874.60546875
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 4
+    osm_area_km2: 29.1
+  Chembur:
+    road_density: 6.73
+    traffic_index: 14.58
+    industrial_distance_km: 1.14
+    industrial_share_pct: 35.1
+    green_cover_pct: 26.9
+    population_density: 35371.8046875
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 4
+    osm_area_km2: 29.1
+  Bandra Kurla Complex:
+    road_density: 8.06
+    traffic_index: 17.95
+    industrial_distance_km: 0.24
+    industrial_share_pct: 11.4
+    green_cover_pct: 8.6
+    population_density: 36226.89453125
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 4
+    osm_area_km2: 29.1
+  Malad:
+    road_density: 6.28
+    traffic_index: 10.96
+    industrial_distance_km: 1.5
+    industrial_share_pct: 5.3
+    green_cover_pct: 4.4
+    population_density: 32592.583984375
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 4
+    osm_area_km2: 29.1
+hyderabad:
+  Charminar:
+    road_density: 7.21
+    traffic_index: 14.37
+    industrial_distance_km: 1.57
+    industrial_share_pct: 0.2
+    green_cover_pct: 1.4
+    population_density: 22178.060546875
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 10
+    osm_area_km2: 29.4
+  Secunderabad:
+    road_density: 6.48
+    traffic_index: 13.69
+    industrial_distance_km: 0.75
+    industrial_share_pct: 0.6
+    green_cover_pct: 5.7
+    population_density: 10170.5263671875
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 7
+    osm_area_km2: 29.4
+  Kukatpally:
+    road_density: 4.6
+    traffic_index: 8.49
+    industrial_distance_km: 1.96
+    industrial_share_pct: 26.8
+    green_cover_pct: 25.3
+    population_density: 10260.1572265625
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 4
+    osm_area_km2: 29.3
+  Gachibowli:
+    road_density: 4.97
+    traffic_index: 10.41
+    industrial_distance_km: 2.7
+    industrial_share_pct: 0.0
+    green_cover_pct: 19.0
+    population_density: 3090.5615234375
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 4
+    osm_area_km2: 29.4
+  HITEC City:
+    road_density: 7.1
+    traffic_index: 15.21
+    industrial_distance_km: 1.37
+    industrial_share_pct: 0.0
+    green_cover_pct: 11.7
+    population_density: 3916.81982421875
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 4
+    osm_area_km2: 29.4
+  Banjara Hills:
+    road_density: 6.83
+    traffic_index: 14.84
+    industrial_distance_km: 2.27
+    industrial_share_pct: 0.0
+    green_cover_pct: 6.9
+    population_density: 8778.2255859375
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 4
+    osm_area_km2: 29.4
+  LB Nagar:
+    road_density: 5.44
+    traffic_index: 11.36
+    industrial_distance_km: 1.92
+    industrial_share_pct: 0.0
+    green_cover_pct: 1.2
+    population_density: 15142.5625
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 13
+    osm_area_km2: 29.4
+  Uppal:
+    road_density: 3.74
+    traffic_index: 7.53
+    industrial_distance_km: 1.26
+    industrial_share_pct: 25.4
+    green_cover_pct: 11.4
+    population_density: 8771.4384765625
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 7
+    osm_area_km2: 29.4
+  Jeedimetla:
+    road_density: 2.84
+    traffic_index: 5.29
+    industrial_distance_km: 2.03
+    industrial_share_pct: 34.8
+    green_cover_pct: 38.6
+    population_density: 12802.482421875
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 7
+    osm_area_km2: 29.3
+kolkata:
+  BBD Bagh:
+    road_density: 7.55
+    traffic_index: 14.99
+    industrial_distance_km: 0.65
+    industrial_share_pct: 4.0
+    green_cover_pct: 7.2
+    population_density: 18121.6171875
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 4
+    osm_area_km2: 28.4
+  Salt Lake:
+    road_density: 9.26
+    traffic_index: 15.52
+    industrial_distance_km: 0.47
+    industrial_share_pct: 6.8
+    green_cover_pct: 12.8
+    population_density: 56881.6953125
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 13
+    osm_area_km2: 28.4
+  Howrah:
+    road_density: 2.42
+    traffic_index: 6.48
+    industrial_distance_km: 2.28
+    industrial_share_pct: 3.7
+    green_cover_pct: 0.6
+    population_density: 4198.36962890625
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 1
+    osm_area_km2: 28.4
+  Park Street:
+    road_density: 8.03
+    traffic_index: 17.61
+    industrial_distance_km: 1.95
+    industrial_share_pct: 4.7
+    green_cover_pct: 10.0
+    population_density: 20025.017578125
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 4
+    osm_area_km2: 28.4
+  Garia:
+    road_density: 3.51
+    traffic_index: 7.44
+    industrial_distance_km: 2.64
+    industrial_share_pct: 0.2
+    green_cover_pct: 1.0
+    population_density: 20620.796875
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 10
+    osm_area_km2: 28.4
+  Behala:
+    road_density: 6.4
+    traffic_index: 11.07
+    industrial_distance_km: 1.6
+    industrial_share_pct: 15.7
+    green_cover_pct: 3.0
+    population_density: 43527.40625
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 16
+    osm_area_km2: 28.4
+  Dum Dum:
+    road_density: 6.34
+    traffic_index: 12.05
+    industrial_distance_km: 1.04
+    industrial_share_pct: 4.1
+    green_cover_pct: 4.1
+    population_density: 65390.75
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 13
+    osm_area_km2: 28.4
+  Barrackpore:
+    road_density: 4.88
+    traffic_index: 11.87
+    industrial_distance_km: 0.24
+    industrial_share_pct: 21.4
+    green_cover_pct: 1.3
+    population_density: 4606.90966796875
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 7
+    osm_area_km2: 28.4
+  Kasba:
+    road_density: 5.33
+    traffic_index: 11.59
+    industrial_distance_km: 0.16
+    industrial_share_pct: 2.1
+    green_cover_pct: 6.2
+    population_density: 21794.185546875
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 10
+    osm_area_km2: 28.4
+chennai:
+  Marina:
+    road_density: 4.03
+    traffic_index: 8.2
+    industrial_distance_km: 1.83
+    industrial_share_pct: 0.2
+    green_cover_pct: 2.7
+    population_density: 14.136284828186035
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 4
+    osm_area_km2: 30.0
+  T Nagar:
+    road_density: 7.09
+    traffic_index: 13.1
+    industrial_distance_km: 1.45
+    industrial_share_pct: 1.6
+    green_cover_pct: 2.1
+    population_density: 21420.705078125
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 10
+    osm_area_km2: 30.0
+  Anna Nagar:
+    road_density: 6.05
+    traffic_index: 11.5
+    industrial_distance_km: 0.73
+    industrial_share_pct: 13.6
+    green_cover_pct: 2.5
+    population_density: 22263.669921875
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 4
+    osm_area_km2: 30.0
+  Adyar:
+    road_density: 3.22
+    traffic_index: 6.56
+    industrial_distance_km: 0.71
+    industrial_share_pct: 1.8
+    green_cover_pct: 27.1
+    population_density: 13865.83984375
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 4
+    osm_area_km2: 30.0
+  Velachery:
+    road_density: 4.03
+    traffic_index: 8.03
+    industrial_distance_km: 2.71
+    industrial_share_pct: 3.5
+    green_cover_pct: 24.4
+    population_density: 15175.19921875
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 7
+    osm_area_km2: 30.0
+  Manali:
+    road_density: 3.03
+    traffic_index: 5.57
+    industrial_distance_km: 0.38
+    industrial_share_pct: 34.9
+    green_cover_pct: 4.8
+    population_density: 7519.7333984375
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 1
+    osm_area_km2: 30.0
+  Tambaram:
+    road_density: 4.65
+    traffic_index: 11.95
+    industrial_distance_km: 2.44
+    industrial_share_pct: 8.1
+    green_cover_pct: 32.7
+    population_density: 5783.2861328125
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 4
+    osm_area_km2: 30.0
+  Mylapore:
+    road_density: 4.39
+    traffic_index: 8.52
+    industrial_distance_km: 1.38
+    industrial_share_pct: 0.4
+    green_cover_pct: 9.1
+    population_density: 6399.0634765625
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 4
+    osm_area_km2: 30.0
+  Porur:
+    road_density: 5.71
+    traffic_index: 11.76
+    industrial_distance_km: 0.77
+    industrial_share_pct: 8.6
+    green_cover_pct: 1.7
+    population_density: 7457.72412109375
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 4
+    osm_area_km2: 30.0
+bengaluru:
+  Majestic:
+    road_density: 10.03
+    traffic_index: 20.25
+    industrial_distance_km: 0.19
+    industrial_share_pct: 8.0
+    green_cover_pct: 19.5
+    population_density: 41474.30078125
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 16
+    osm_area_km2: 30.0
+  Koramangala:
+    road_density: 7.06
+    traffic_index: 14.99
+    industrial_distance_km: 0.7
+    industrial_share_pct: 1.4
+    green_cover_pct: 18.6
+    population_density: 9551.548828125
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 13
+    osm_area_km2: 30.0
+  Indiranagar:
+    road_density: 6.93
+    traffic_index: 13.72
+    industrial_distance_km: 0.65
+    industrial_share_pct: 17.7
+    green_cover_pct: 15.3
+    population_density: 15842.0576171875
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 13
+    osm_area_km2: 30.0
+  Whitefield:
+    road_density: 3.11
+    traffic_index: 5.14
+    industrial_distance_km: 0.9
+    industrial_share_pct: 9.1
+    green_cover_pct: 14.4
+    population_density: 417.1204528808594
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 4
+    osm_area_km2: 30.0
+  Electronic City:
+    road_density: 5.64
+    traffic_index: 12.2
+    industrial_distance_km: 0.8
+    industrial_share_pct: 5.6
+    green_cover_pct: 11.3
+    population_density: 1025.84716796875
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 4
+    osm_area_km2: 30.0
+  Peenya:
+    road_density: 6.52
+    traffic_index: 12.27
+    industrial_distance_km: 0.2
+    industrial_share_pct: 14.1
+    green_cover_pct: 8.6
+    population_density: 29732.7734375
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 4
+    osm_area_km2: 30.0
+  Jayanagar:
+    road_density: 10.03
+    traffic_index: 19.52
+    industrial_distance_km: 0.8
+    industrial_share_pct: 2.3
+    green_cover_pct: 12.5
+    population_density: 14768.6650390625
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 16
+    osm_area_km2: 30.0
+  Hebbal:
+    road_density: 6.52
+    traffic_index: 11.66
+    industrial_distance_km: 0.71
+    industrial_share_pct: 4.2
+    green_cover_pct: 14.0
+    population_density: 26998.896484375
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 13
+    osm_area_km2: 30.0
+  Bellandur:
+    road_density: 3.41
+    traffic_index: 6.1
+    industrial_distance_km: 0.72
+    industrial_share_pct: 3.9
+    green_cover_pct: 26.7
+    population_density: 942.2952270507812
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 4
+    osm_area_km2: 30.0
+lucknow:
+  Hazratganj:
+    road_density: 5.22
+    traffic_index: 9.58
+    industrial_distance_km: 1.96
+    industrial_share_pct: 1.5
+    green_cover_pct: 13.8
+    population_density: 10239.68359375
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 1
+    osm_area_km2: 27.5
+  Aminabad:
+    road_density: 5.05
+    traffic_index: 9.14
+    industrial_distance_km: 1.11
+    industrial_share_pct: 7.6
+    green_cover_pct: 5.9
+    population_density: 10915.541015625
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 1
+    osm_area_km2: 27.5
+  Gomti Nagar:
+    road_density: 6.23
+    traffic_index: 8.94
+    industrial_distance_km: 1.58
+    industrial_share_pct: 1.5
+    green_cover_pct: 14.3
+    population_density: 7810.04150390625
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 1
+    osm_area_km2: 27.5
+  Alambagh:
+    road_density: 5.12
+    traffic_index: 7.9
+    industrial_distance_km: 2.38
+    industrial_share_pct: 7.8
+    green_cover_pct: 9.5
+    population_density: 8274.9453125
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 1
+    osm_area_km2: 27.5
+  Indira Nagar:
+    road_density: 6.24
+    traffic_index: 9.44
+    industrial_distance_km: 1.98
+    industrial_share_pct: 1.3
+    green_cover_pct: 61.3
+    population_density: 8945.82421875
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 1
+    osm_area_km2: 27.4
+  Chinhat:
+    road_density: 3.33
+    traffic_index: 4.96
+    industrial_distance_km: 15.0
+    industrial_share_pct: 0.0
+    green_cover_pct: 1.7
+    population_density: 5041.74951171875
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 1
+    osm_area_km2: 27.4
+  Amausi:
+    road_density: 3.63
+    traffic_index: 6.1
+    industrial_distance_km: 0.7
+    industrial_share_pct: 10.9
+    green_cover_pct: 1.7
+    population_density: 5481.55126953125
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 1
+    osm_area_km2: 27.5
+  Rajajipuram:
+    road_density: 4.1
+    traffic_index: 7.82
+    industrial_distance_km: 1.21
+    industrial_share_pct: 2.7
+    green_cover_pct: 4.5
+    population_density: 6774.03857421875
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 1
+    osm_area_km2: 27.5
+  Jankipuram:
+    road_density: 5.44
+    traffic_index: 8.57
+    industrial_distance_km: 0.88
+    industrial_share_pct: 0.0
+    green_cover_pct: 2.0
+    population_density: 3887.8603515625
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 1
+    osm_area_km2: 27.4
+pune:
+  Shivajinagar:
+    road_density: 6.71
+    traffic_index: 14.5
+    industrial_distance_km: 0.51
+    industrial_share_pct: 1.2
+    green_cover_pct: 9.0
+    population_density: 24180.68359375
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 4
+    osm_area_km2: 29.2
+  Kothrud:
+    road_density: 5.02
+    traffic_index: 9.78
+    industrial_distance_km: 0.22
+    industrial_share_pct: 3.3
+    green_cover_pct: 100
+    population_density: 4950.12060546875
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 4
+    osm_area_km2: 29.2
+  Hadapsar:
+    road_density: 4.75
+    traffic_index: 8.48
+    industrial_distance_km: 1.07
+    industrial_share_pct: 14.5
+    green_cover_pct: 4.4
+    population_density: 20998.525390625
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 4
+    osm_area_km2: 29.2
+  Kharadi:
+    road_density: 4.4
+    traffic_index: 8.7
+    industrial_distance_km: 1.54
+    industrial_share_pct: 3.0
+    green_cover_pct: 9.9
+    population_density: 16719.28125
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 4
+    osm_area_km2: 29.2
+  Hinjewadi:
+    road_density: 4.02
+    traffic_index: 8.99
+    industrial_distance_km: 0.66
+    industrial_share_pct: 7.0
+    green_cover_pct: 100
+    population_density: 1190.989013671875
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 4
+    osm_area_km2: 29.2
+  Pimpri-Chinchwad:
+    road_density: 6.39
+    traffic_index: 14.16
+    industrial_distance_km: 0.7
+    industrial_share_pct: 31.4
+    green_cover_pct: 8.2
+    population_density: 8672.07421875
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 4
+    osm_area_km2: 29.2
+  Katraj:
+    road_density: 3.39
+    traffic_index: 8.31
+    industrial_distance_km: 2.53
+    industrial_share_pct: 2.2
+    green_cover_pct: 100
+    population_density: 13461.1474609375
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 7
+    osm_area_km2: 29.2
+  Pashan:
+    road_density: 3.62
+    traffic_index: 7.35
+    industrial_distance_km: 1.47
+    industrial_share_pct: 0.6
+    green_cover_pct: 100
+    population_density: 3493.909423828125
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 4
+    osm_area_km2: 29.2
+  Bhosari:
+    road_density: 4.06
+    traffic_index: 9.3
+    industrial_distance_km: 0.94
+    industrial_share_pct: 19.3
+    green_cover_pct: 5.4
+    population_density: 5082.76708984375
+    source: OpenStreetMap + WorldPop 2020
+    osm_tiles: 4
+    osm_area_km2: 29.2

@@ -1,0 +1,6 @@
+/data/
+/database/dumps/
+/tests/__pycache__/
+/ml/__pycache__/
+*.zip
+/docs/screenshots/

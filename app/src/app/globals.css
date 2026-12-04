@@ -1,0 +1,133 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0d0d0d;
+  --card: #1a1a1a;
+  --red: #e10600;
+  --muted: #8a8a8a;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  background:
+    radial-gradient(1100px 520px at 50% -220px, rgba(225, 6, 0, 0.16), transparent 70%),
+    var(--bg);
+  color: #fff;
+  min-height: 100vh;
+  font-feature-settings: "cv11", "ss01";
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: rgba(225, 6, 0, 0.4);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #111;
+}
+::-webkit-scrollbar-thumb {
+  background: #2c2c2c;
+  border-radius: 99px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3d3d3d;
+}
+
+@layer components {
+  .card {
+    @apply rounded-2xl border border-white/[0.06] bg-ink-800/90 shadow-card backdrop-blur-sm;
+  }
+  .card-pad {
+    @apply p-5 sm:p-6;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold
+      transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-red-500/60;
+  }
+  .btn-primary {
+    @apply btn bg-red-500 text-white hover:bg-red-400 active:scale-[0.99];
+  }
+  .btn-ghost {
+    @apply btn border border-white/10 bg-white/[0.03] text-white/90 hover:border-white/20 hover:bg-white/[0.06];
+  }
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.04]
+      px-3 py-1 text-xs font-medium text-white/70;
+  }
+  .label {
+    @apply text-[11px] font-semibold uppercase tracking-[0.14em] text-white/40;
+  }
+  .h1 {
+    @apply font-display text-3xl font-semibold tracking-tight sm:text-4xl;
+  }
+  .h2 {
+    @apply font-display text-xl font-semibold tracking-tight sm:text-2xl;
+  }
+  .muted {
+    @apply text-white/55;
+  }
+  .link-underline {
+    @apply underline decoration-red-500/60 decoration-2 underline-offset-4 hover:decoration-red-400;
+  }
+}
+
+/* Leaflet dark tweaks */
+.leaflet-container {
+  background: #0b0b0b !important;
+  font-family: inherit;
+  outline: none;
+}
+.leaflet-control-attribution {
+  background: rgba(13, 13, 13, 0.7) !important;
+  color: #666 !important;
+  font-size: 9px !important;
+}
+.leaflet-control-attribution a {
+  color: #888 !important;
+}
+.leaflet-bar,
+.leaflet-bar a {
+  background: #1a1a1a !important;
+  color: #fff !important;
+  border-color: #2a2a2a !important;
+}
+.leaflet-bar a:hover {
+  background: #242424 !important;
+}
+.leaflet-tooltip {
+  background: #111 !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  color: #fff !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6) !important;
+  border-radius: 10px !important;
+  font-size: 12px !important;
+}
+.leaflet-tooltip-top:before {
+  border-top-color: #111 !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+/* OpenStreetMap tiles are key-free (CARTO now needs an API key); invert them
+   so they match the dark red/black theme. */
+.tile-dark {
+  filter: invert(1) hue-rotate(180deg) brightness(0.75) contrast(0.9) saturate(0.6);
+}

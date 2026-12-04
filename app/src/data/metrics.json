@@ -1,0 +1,1229 @@
+{
+  "generated_at": "2026-12-04T17:21:56.858843+00:00",
+  "split": {
+    "train_end": "2026-08-31",
+    "val_end": "2026-10-15"
+  },
+  "horizons": {
+    "1": {
+      "baseline_persistence": {
+        "mae": 6.92,
+        "rmse": 11.9,
+        "n": 81072,
+        "category_accuracy": 0.915
+      },
+      "global_lgbm": {
+        "mae": 2.11,
+        "rmse": 4.33,
+        "n": 81072,
+        "category_accuracy": 0.965,
+        "best_iteration": 450,
+        "train_seconds": 17.2
+      }
+    },
+    "6": {
+      "baseline_persistence": {
+        "mae": 36.65,
+        "rmse": 54.3,
+        "n": 80712,
+        "category_accuracy": 0.585
+      },
+      "ridge": {
+        "mae": 17.89,
+        "rmse": 25.54,
+        "n": 80712,
+        "category_accuracy": 0.764
+      },
+      "random_forest": {
+        "mae": 15.59,
+        "rmse": 22.61,
+        "n": 80712,
+        "category_accuracy": 0.791
+      },
+      "global_lgbm": {
+        "mae": 13.71,
+        "rmse": 20.15,
+        "n": 80712,
+        "category_accuracy": 0.816,
+        "best_iteration": 450,
+        "train_seconds": 26.3
+      },
+      "per_city_lgbm": {
+        "bengaluru": {
+          "mae": 11.68,
+          "rmse": 15.01,
+          "n": 10089,
+          "category_accuracy": 0.791,
+          "baseline_mae": 30.18
+        },
+        "chennai": {
+          "mae": 14.28,
+          "rmse": 21.33,
+          "n": 10089,
+          "category_accuracy": 0.825,
+          "baseline_mae": 21.05
+        },
+        "delhi": {
+          "mae": 12.92,
+          "rmse": 17.75,
+          "n": 10089,
+          "category_accuracy": 0.854,
+          "baseline_mae": 19.82
+        },
+        "hyderabad": {
+          "mae": 10.95,
+          "rmse": 14.83,
+          "n": 10089,
+          "category_accuracy": 0.837,
+          "baseline_mae": 33.16
+        },
+        "kolkata": {
+          "mae": 26.84,
+          "rmse": 34.55,
+          "n": 10089,
+          "category_accuracy": 0.626,
+          "baseline_mae": 41.83
+        },
+        "lucknow": {
+          "mae": 13.05,
+          "rmse": 17.15,
+          "n": 10089,
+          "category_accuracy": 0.812,
+          "baseline_mae": 20.05
+        },
+        "mumbai": {
+          "mae": 23.42,
+          "rmse": 32.26,
+          "n": 10089,
+          "category_accuracy": 0.658,
+          "baseline_mae": 87.91
+        },
+        "pune": {
+          "mae": 11.02,
+          "rmse": 14.02,
+          "n": 10089,
+          "category_accuracy": 0.872,
+          "baseline_mae": 39.17
+        }
+      },
+      "per_city_combined": {
+        "mae": 15.52,
+        "rmse": 22.19,
+        "n": 80712,
+        "category_accuracy": 0.785
+      },
+      "per_city_wins": "5/8 cities",
+      "global_by_city": {
+        "bengaluru": {
+          "mae": 11.25,
+          "rmse": 14.79,
+          "n": 10089,
+          "category_accuracy": 0.815,
+          "baseline_mae": 30.18
+        },
+        "chennai": {
+          "mae": 12.57,
+          "rmse": 18.04,
+          "n": 10089,
+          "category_accuracy": 0.827,
+          "baseline_mae": 21.05
+        },
+        "delhi": {
+          "mae": 12.03,
+          "rmse": 17.24,
+          "n": 10089,
+          "category_accuracy": 0.868,
+          "baseline_mae": 19.82
+        },
+        "hyderabad": {
+          "mae": 8.85,
+          "rmse": 11.75,
+          "n": 10089,
+          "category_accuracy": 0.868,
+          "baseline_mae": 33.16
+        },
+        "kolkata": {
+          "mae": 18.7,
+          "rmse": 26.0,
+          "n": 10089,
+          "category_accuracy": 0.762,
+          "baseline_mae": 41.83
+        },
+        "lucknow": {
+          "mae": 11.74,
+          "rmse": 15.59,
+          "n": 10089,
+          "category_accuracy": 0.846,
+          "baseline_mae": 20.05
+        },
+        "mumbai": {
+          "mae": 25.59,
+          "rmse": 34.87,
+          "n": 10089,
+          "category_accuracy": 0.636,
+          "baseline_mae": 87.91
+        },
+        "pune": {
+          "mae": 8.94,
+          "rmse": 11.59,
+          "n": 10089,
+          "category_accuracy": 0.901,
+          "baseline_mae": 39.17
+        }
+      },
+      "by_season": {
+        "post-monsoon": {
+          "mae": 13.71,
+          "rmse": 20.15,
+          "n": 80712,
+          "category_accuracy": 0.816
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "Good",
+          "Satisfactory",
+          "Moderate",
+          "Poor",
+          "Very Poor",
+          "Severe"
+        ],
+        "matrix": [
+          [
+            2786,
+            2052,
+            2,
+            0,
+            0,
+            211
+          ],
+          [
+            612,
+            22119,
+            2778,
+            0,
+            0,
+            376
+          ],
+          [
+            0,
+            1855,
+            25086,
+            1433,
+            2,
+            306
+          ],
+          [
+            0,
+            0,
+            1802,
+            8772,
+            169,
+            116
+          ],
+          [
+            0,
+            0,
+            59,
+            2974,
+            7062,
+            140
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "12": {
+      "baseline_persistence": {
+        "mae": 53.08,
+        "rmse": 72.71,
+        "n": 80280,
+        "category_accuracy": 0.412
+      },
+      "global_lgbm": {
+        "mae": 21.29,
+        "rmse": 29.94,
+        "n": 80280,
+        "category_accuracy": 0.722,
+        "best_iteration": 289,
+        "train_seconds": 18.9
+      }
+    },
+    "24": {
+      "baseline_persistence": {
+        "mae": 30.79,
+        "rmse": 45.84,
+        "n": 79416,
+        "category_accuracy": 0.643
+      },
+      "ridge": {
+        "mae": 29.12,
+        "rmse": 41.83,
+        "n": 79416,
+        "category_accuracy": 0.628
+      },
+      "random_forest": {
+        "mae": 30.27,
+        "rmse": 43.18,
+        "n": 79416,
+        "category_accuracy": 0.624
+      },
+      "global_lgbm": {
+        "mae": 28.06,
+        "rmse": 40.41,
+        "n": 79416,
+        "category_accuracy": 0.649,
+        "best_iteration": 124,
+        "train_seconds": 30.6
+      },
+      "per_city_lgbm": {
+        "bengaluru": {
+          "mae": 18.26,
+          "rmse": 22.71,
+          "n": 9927,
+          "category_accuracy": 0.679,
+          "baseline_mae": 18.26
+        },
+        "chennai": {
+          "mae": 26.96,
+          "rmse": 34.91,
+          "n": 9927,
+          "category_accuracy": 0.65,
+          "baseline_mae": 27.33
+        },
+        "delhi": {
+          "mae": 50.25,
+          "rmse": 65.51,
+          "n": 9927,
+          "category_accuracy": 0.512,
+          "baseline_mae": 49.27
+        },
+        "hyderabad": {
+          "mae": 14.28,
+          "rmse": 20.43,
+          "n": 9927,
+          "category_accuracy": 0.795,
+          "baseline_mae": 14.75
+        },
+        "kolkata": {
+          "mae": 52.9,
+          "rmse": 67.52,
+          "n": 9927,
+          "category_accuracy": 0.445,
+          "baseline_mae": 46.19
+        },
+        "lucknow": {
+          "mae": 50.14,
+          "rmse": 60.68,
+          "n": 9927,
+          "category_accuracy": 0.422,
+          "baseline_mae": 47.68
+        },
+        "mumbai": {
+          "mae": 31.58,
+          "rmse": 42.3,
+          "n": 9927,
+          "category_accuracy": 0.558,
+          "baseline_mae": 30.16
+        },
+        "pune": {
+          "mae": 11.42,
+          "rmse": 14.8,
+          "n": 9927,
+          "category_accuracy": 0.866,
+          "baseline_mae": 12.64
+        }
+      },
+      "per_city_combined": {
+        "mae": 31.97,
+        "rmse": 45.68,
+        "n": 79416,
+        "category_accuracy": 0.616
+      },
+      "per_city_wins": "4/8 cities",
+      "global_by_city": {
+        "bengaluru": {
+          "mae": 16.7,
+          "rmse": 21.68,
+          "n": 9927,
+          "category_accuracy": 0.688,
+          "baseline_mae": 18.26
+        },
+        "chennai": {
+          "mae": 25.76,
+          "rmse": 33.61,
+          "n": 9927,
+          "category_accuracy": 0.632,
+          "baseline_mae": 27.33
+        },
+        "delhi": {
+          "mae": 41.55,
+          "rmse": 54.86,
+          "n": 9927,
+          "category_accuracy": 0.576,
+          "baseline_mae": 49.27
+        },
+        "hyderabad": {
+          "mae": 13.4,
+          "rmse": 19.19,
+          "n": 9927,
+          "category_accuracy": 0.806,
+          "baseline_mae": 14.75
+        },
+        "kolkata": {
+          "mae": 42.04,
+          "rmse": 56.17,
+          "n": 9927,
+          "category_accuracy": 0.52,
+          "baseline_mae": 46.19
+        },
+        "lucknow": {
+          "mae": 41.16,
+          "rmse": 52.92,
+          "n": 9927,
+          "category_accuracy": 0.539,
+          "baseline_mae": 47.68
+        },
+        "mumbai": {
+          "mae": 32.47,
+          "rmse": 43.71,
+          "n": 9927,
+          "category_accuracy": 0.569,
+          "baseline_mae": 30.16
+        },
+        "pune": {
+          "mae": 11.35,
+          "rmse": 14.79,
+          "n": 9927,
+          "category_accuracy": 0.864,
+          "baseline_mae": 12.64
+        }
+      },
+      "by_season": {
+        "post-monsoon": {
+          "mae": 28.06,
+          "rmse": 40.41,
+          "n": 79416,
+          "category_accuracy": 0.649
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "Good",
+          "Satisfactory",
+          "Moderate",
+          "Poor",
+          "Very Poor",
+          "Severe"
+        ],
+        "matrix": [
+          [
+            945,
+            3696,
+            165,
+            3,
+            0,
+            95
+          ],
+          [
+            698,
+            19406,
+            4806,
+            243,
+            0,
+            345
+          ],
+          [
+            0,
+            3859,
+            20040,
+            3785,
+            194,
+            299
+          ],
+          [
+            0,
+            91,
+            3264,
+            6229,
+            1032,
+            98
+          ],
+          [
+            0,
+            0,
+            438,
+            4662,
+            4932,
+            91
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "36": {
+      "baseline_persistence": {
+        "mae": 65.92,
+        "rmse": 85.36,
+        "n": 78552,
+        "category_accuracy": 0.32
+      },
+      "global_lgbm": {
+        "mae": 38.51,
+        "rmse": 53.33,
+        "n": 78552,
+        "category_accuracy": 0.559,
+        "best_iteration": 120,
+        "train_seconds": 25.2
+      }
+    },
+    "48": {
+      "baseline_persistence": {
+        "mae": 44.96,
+        "rmse": 65.27,
+        "n": 77688,
+        "category_accuracy": 0.535
+      },
+      "ridge": {
+        "mae": 43.14,
+        "rmse": 60.22,
+        "n": 77688,
+        "category_accuracy": 0.517
+      },
+      "random_forest": {
+        "mae": 45.56,
+        "rmse": 62.84,
+        "n": 77688,
+        "category_accuracy": 0.496
+      },
+      "global_lgbm": {
+        "mae": 41.38,
+        "rmse": 57.58,
+        "n": 77688,
+        "category_accuracy": 0.535,
+        "best_iteration": 97,
+        "train_seconds": 6.4
+      },
+      "per_city_lgbm": {
+        "bengaluru": {
+          "mae": 23.44,
+          "rmse": 28.93,
+          "n": 9711,
+          "category_accuracy": 0.618,
+          "baseline_mae": 26.13
+        },
+        "chennai": {
+          "mae": 37.01,
+          "rmse": 44.94,
+          "n": 9711,
+          "category_accuracy": 0.514,
+          "baseline_mae": 39.81
+        },
+        "delhi": {
+          "mae": 75.27,
+          "rmse": 86.81,
+          "n": 9711,
+          "category_accuracy": 0.274,
+          "baseline_mae": 67.39
+        },
+        "hyderabad": {
+          "mae": 19.61,
+          "rmse": 26.57,
+          "n": 9711,
+          "category_accuracy": 0.717,
+          "baseline_mae": 21.86
+        },
+        "kolkata": {
+          "mae": 79.36,
+          "rmse": 98.0,
+          "n": 9711,
+          "category_accuracy": 0.323,
+          "baseline_mae": 79.71
+        },
+        "lucknow": {
+          "mae": 74.84,
+          "rmse": 89.69,
+          "n": 9711,
+          "category_accuracy": 0.331,
+          "baseline_mae": 71.5
+        },
+        "mumbai": {
+          "mae": 40.5,
+          "rmse": 53.18,
+          "n": 9711,
+          "category_accuracy": 0.484,
+          "baseline_mae": 37.88
+        },
+        "pune": {
+          "mae": 12.66,
+          "rmse": 16.18,
+          "n": 9711,
+          "category_accuracy": 0.862,
+          "baseline_mae": 15.37
+        }
+      },
+      "per_city_combined": {
+        "mae": 45.33,
+        "rmse": 63.08,
+        "n": 77688,
+        "category_accuracy": 0.515
+      },
+      "per_city_wins": "5/8 cities",
+      "global_by_city": {
+        "bengaluru": {
+          "mae": 23.21,
+          "rmse": 29.61,
+          "n": 9711,
+          "category_accuracy": 0.598,
+          "baseline_mae": 26.13
+        },
+        "chennai": {
+          "mae": 37.21,
+          "rmse": 47.02,
+          "n": 9711,
+          "category_accuracy": 0.532,
+          "baseline_mae": 39.81
+        },
+        "delhi": {
+          "mae": 57.16,
+          "rmse": 70.56,
+          "n": 9711,
+          "category_accuracy": 0.407,
+          "baseline_mae": 67.39
+        },
+        "hyderabad": {
+          "mae": 18.18,
+          "rmse": 24.3,
+          "n": 9711,
+          "category_accuracy": 0.732,
+          "baseline_mae": 21.86
+        },
+        "kolkata": {
+          "mae": 75.18,
+          "rmse": 94.64,
+          "n": 9711,
+          "category_accuracy": 0.358,
+          "baseline_mae": 79.71
+        },
+        "lucknow": {
+          "mae": 65.69,
+          "rmse": 77.17,
+          "n": 9711,
+          "category_accuracy": 0.354,
+          "baseline_mae": 71.5
+        },
+        "mumbai": {
+          "mae": 40.71,
+          "rmse": 51.58,
+          "n": 9711,
+          "category_accuracy": 0.447,
+          "baseline_mae": 37.88
+        },
+        "pune": {
+          "mae": 13.71,
+          "rmse": 17.26,
+          "n": 9711,
+          "category_accuracy": 0.854,
+          "baseline_mae": 15.37
+        }
+      },
+      "by_season": {
+        "post-monsoon": {
+          "mae": 41.38,
+          "rmse": 57.58,
+          "n": 77688,
+          "category_accuracy": 0.535
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "Good",
+          "Satisfactory",
+          "Moderate",
+          "Poor",
+          "Very Poor",
+          "Severe"
+        ],
+        "matrix": [
+          [
+            121,
+            3728,
+            581,
+            188,
+            0,
+            97
+          ],
+          [
+            274,
+            16718,
+            6518,
+            982,
+            0,
+            383
+          ],
+          [
+            13,
+            4826,
+            17375,
+            4935,
+            133,
+            288
+          ],
+          [
+            0,
+            392,
+            3387,
+            6439,
+            204,
+            101
+          ],
+          [
+            0,
+            107,
+            1139,
+            7727,
+            933,
+            99
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    }
+  },
+  "conformal": {
+    "1": {
+      "global": [
+        -2.3,
+        2.6
+      ],
+      "bengaluru": [
+        -2.0,
+        1.8
+      ],
+      "chennai": [
+        -1.7,
+        2.4
+      ],
+      "delhi": [
+        -4.3,
+        4.8
+      ],
+      "hyderabad": [
+        -2.0,
+        1.9
+      ],
+      "kolkata": [
+        -2.9,
+        3.3
+      ],
+      "lucknow": [
+        -2.2,
+        2.5
+      ],
+      "mumbai": [
+        -1.8,
+        4.7
+      ],
+      "pune": [
+        -2.2,
+        1.9
+      ]
+    },
+    "6": {
+      "global": [
+        -16.7,
+        21.1
+      ],
+      "bengaluru": [
+        -13.8,
+        12.5
+      ],
+      "chennai": [
+        -15.1,
+        25.8
+      ],
+      "delhi": [
+        -29.8,
+        35.7
+      ],
+      "hyderabad": [
+        -14.3,
+        11.0
+      ],
+      "kolkata": [
+        -21.8,
+        26.9
+      ],
+      "lucknow": [
+        -16.6,
+        16.0
+      ],
+      "mumbai": [
+        -11.2,
+        44.4
+      ],
+      "pune": [
+        -12.9,
+        12.9
+      ]
+    },
+    "12": {
+      "global": [
+        -23.8,
+        29.1
+      ],
+      "bengaluru": [
+        -17.9,
+        15.9
+      ],
+      "chennai": [
+        -26.9,
+        34.2
+      ],
+      "delhi": [
+        -43.2,
+        52.7
+      ],
+      "hyderabad": [
+        -17.0,
+        12.5
+      ],
+      "kolkata": [
+        -28.0,
+        39.1
+      ],
+      "lucknow": [
+        -25.3,
+        18.6
+      ],
+      "mumbai": [
+        -21.8,
+        68.9
+      ],
+      "pune": [
+        -15.7,
+        18.1
+      ]
+    },
+    "24": {
+      "global": [
+        -27.4,
+        33.1
+      ],
+      "bengaluru": [
+        -18.8,
+        18.3
+      ],
+      "chennai": [
+        -31.4,
+        35.0
+      ],
+      "delhi": [
+        -62.9,
+        77.9
+      ],
+      "hyderabad": [
+        -16.5,
+        15.2
+      ],
+      "kolkata": [
+        -32.7,
+        51.8
+      ],
+      "lucknow": [
+        -31.7,
+        21.1
+      ],
+      "mumbai": [
+        -19.0,
+        54.5
+      ],
+      "pune": [
+        -17.4,
+        20.5
+      ]
+    },
+    "36": {
+      "global": [
+        -34.6,
+        45.1
+      ],
+      "bengaluru": [
+        -25.8,
+        20.4
+      ],
+      "chennai": [
+        -40.7,
+        45.0
+      ],
+      "delhi": [
+        -76.1,
+        94.5
+      ],
+      "hyderabad": [
+        -22.4,
+        16.7
+      ],
+      "kolkata": [
+        -41.9,
+        69.2
+      ],
+      "lucknow": [
+        -35.5,
+        28.0
+      ],
+      "mumbai": [
+        -27.2,
+        99.9
+      ],
+      "pune": [
+        -22.2,
+        29.6
+      ]
+    },
+    "48": {
+      "global": [
+        -36.4,
+        48.7
+      ],
+      "bengaluru": [
+        -27.3,
+        23.6
+      ],
+      "chennai": [
+        -42.0,
+        49.3
+      ],
+      "delhi": [
+        -89.4,
+        115.0
+      ],
+      "hyderabad": [
+        -21.1,
+        18.5
+      ],
+      "kolkata": [
+        -39.2,
+        72.9
+      ],
+      "lucknow": [
+        -39.1,
+        34.3
+      ],
+      "mumbai": [
+        -24.6,
+        80.8
+      ],
+      "pune": [
+        -22.9,
+        32.8
+      ]
+    }
+  },
+  "models": {
+    "global": "LightGBM, one model per horizon knot, trained on all cities",
+    "per_city": "LightGBM per city, compared against the global model at 6/24/48 h",
+    "baseline": "Persistence: forecast = current AQI",
+    "interval": "Split-conformal 80% intervals calibrated on the validation window"
+  },
+  "features": [
+    "aqi_now",
+    "aqi_lag1",
+    "aqi_lag3",
+    "aqi_lag6",
+    "aqi_lag12",
+    "aqi_lag24",
+    "aqi_lag48",
+    "aqi_roll6",
+    "aqi_roll24",
+    "aqi_roll72",
+    "aqi_max24",
+    "aqi_min24",
+    "aqi_std24",
+    "aqi_delta1",
+    "aqi_delta24",
+    "pm25_now",
+    "pm25_lag24",
+    "temp_now",
+    "humidity_now",
+    "wind_now",
+    "wind_dir_sin",
+    "wind_dir_cos",
+    "pressure_now",
+    "rain_24h",
+    "temp_t",
+    "humidity_t",
+    "wind_t",
+    "rain_t",
+    "wind_dir_sin_t",
+    "wind_dir_cos_t",
+    "hour",
+    "dow",
+    "month",
+    "doy_sin",
+    "doy_cos",
+    "is_weekend",
+    "event_weight",
+    "is_festival",
+    "road_density",
+    "traffic_index",
+    "industrial_distance",
+    "industrial_share",
+    "green_cover",
+    "log_population",
+    "city_aqi_now",
+    "area_vs_city",
+    "fire_count_48h",
+    "fire_min_dist"
+  ],
+  "leave_one_city_out": {
+    "6": {
+      "bengaluru": {
+        "mae": 12.2,
+        "rmse": 15.9,
+        "n": 10089,
+        "category_accuracy": 0.788,
+        "baseline_mae": 30.18
+      },
+      "chennai": {
+        "mae": 14.5,
+        "rmse": 19.99,
+        "n": 10089,
+        "category_accuracy": 0.795,
+        "baseline_mae": 21.05
+      },
+      "delhi": {
+        "mae": 13.81,
+        "rmse": 18.95,
+        "n": 10089,
+        "category_accuracy": 0.85,
+        "baseline_mae": 19.82
+      },
+      "hyderabad": {
+        "mae": 9.14,
+        "rmse": 12.04,
+        "n": 10089,
+        "category_accuracy": 0.865,
+        "baseline_mae": 33.16
+      },
+      "kolkata": {
+        "mae": 19.97,
+        "rmse": 26.89,
+        "n": 10089,
+        "category_accuracy": 0.731,
+        "baseline_mae": 41.83
+      },
+      "lucknow": {
+        "mae": 12.53,
+        "rmse": 16.66,
+        "n": 10089,
+        "category_accuracy": 0.848,
+        "baseline_mae": 20.05
+      },
+      "mumbai": {
+        "mae": 50.76,
+        "rmse": 65.11,
+        "n": 10089,
+        "category_accuracy": 0.46,
+        "baseline_mae": 87.91
+      },
+      "pune": {
+        "mae": 9.22,
+        "rmse": 11.86,
+        "n": 10089,
+        "category_accuracy": 0.892,
+        "baseline_mae": 39.17
+      }
+    },
+    "24": {
+      "bengaluru": {
+        "mae": 17.63,
+        "rmse": 23.09,
+        "n": 9927,
+        "category_accuracy": 0.675,
+        "baseline_mae": 18.26
+      },
+      "chennai": {
+        "mae": 25.56,
+        "rmse": 33.51,
+        "n": 9927,
+        "category_accuracy": 0.633,
+        "baseline_mae": 27.33
+      },
+      "delhi": {
+        "mae": 42.89,
+        "rmse": 54.72,
+        "n": 9927,
+        "category_accuracy": 0.551,
+        "baseline_mae": 49.27
+      },
+      "hyderabad": {
+        "mae": 13.5,
+        "rmse": 19.11,
+        "n": 9927,
+        "category_accuracy": 0.805,
+        "baseline_mae": 14.75
+      },
+      "kolkata": {
+        "mae": 42.53,
+        "rmse": 56.97,
+        "n": 9927,
+        "category_accuracy": 0.526,
+        "baseline_mae": 46.19
+      },
+      "lucknow": {
+        "mae": 41.66,
+        "rmse": 53.05,
+        "n": 9927,
+        "category_accuracy": 0.525,
+        "baseline_mae": 47.68
+      },
+      "mumbai": {
+        "mae": 39.08,
+        "rmse": 51.21,
+        "n": 9927,
+        "category_accuracy": 0.523,
+        "baseline_mae": 30.16
+      },
+      "pune": {
+        "mae": 11.83,
+        "rmse": 15.42,
+        "n": 9927,
+        "category_accuracy": 0.864,
+        "baseline_mae": 12.64
+      }
+    },
+    "48": {
+      "bengaluru": {
+        "mae": 24.09,
+        "rmse": 31.17,
+        "n": 9711,
+        "category_accuracy": 0.579,
+        "baseline_mae": 26.13
+      },
+      "chennai": {
+        "mae": 36.98,
+        "rmse": 47.45,
+        "n": 9711,
+        "category_accuracy": 0.532,
+        "baseline_mae": 39.81
+      },
+      "delhi": {
+        "mae": 65.22,
+        "rmse": 78.32,
+        "n": 9711,
+        "category_accuracy": 0.366,
+        "baseline_mae": 67.39
+      },
+      "hyderabad": {
+        "mae": 18.24,
+        "rmse": 24.06,
+        "n": 9711,
+        "category_accuracy": 0.732,
+        "baseline_mae": 21.86
+      },
+      "kolkata": {
+        "mae": 74.04,
+        "rmse": 94.11,
+        "n": 9711,
+        "category_accuracy": 0.38,
+        "baseline_mae": 79.71
+      },
+      "lucknow": {
+        "mae": 67.33,
+        "rmse": 79.44,
+        "n": 9711,
+        "category_accuracy": 0.358,
+        "baseline_mae": 71.5
+      },
+      "mumbai": {
+        "mae": 52.34,
+        "rmse": 62.85,
+        "n": 9711,
+        "category_accuracy": 0.4,
+        "baseline_mae": 37.88
+      },
+      "pune": {
+        "mae": 16.22,
+        "rmse": 20.08,
+        "n": 9711,
+        "category_accuracy": 0.812,
+        "baseline_mae": 15.37
+      }
+    }
+  },
+  "cold_start": {
+    "city": "pune",
+    "horizon": 24,
+    "no_local_data": {
+      "mae": 11.83,
+      "rmse": 15.42,
+      "n": 9927,
+      "category_accuracy": 0.864,
+      "baseline_mae": 12.64
+    },
+    "curve": [
+      {
+        "days": 0,
+        "mae": 11.83,
+        "category_accuracy": 0.864
+      },
+      {
+        "days": 1,
+        "mae": 18.4,
+        "category_accuracy": 0.761
+      },
+      {
+        "days": 3,
+        "mae": 16.24,
+        "category_accuracy": 0.734
+      },
+      {
+        "days": 7,
+        "mae": 12.34,
+        "category_accuracy": 0.869
+      },
+      {
+        "days": 14,
+        "mae": 11.77,
+        "category_accuracy": 0.863
+      },
+      {
+        "days": 30,
+        "mae": 11.5,
+        "category_accuracy": 0.865
+      },
+      {
+        "days": 60,
+        "mae": 16.46,
+        "category_accuracy": 0.719
+      },
+      {
+        "days": 90,
+        "mae": 13.02,
+        "category_accuracy": 0.832
+      }
+    ]
+  }
+}

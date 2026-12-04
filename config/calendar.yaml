@@ -1,0 +1,37 @@
+# Calendar layer: holidays, festivals and recurring seasonal effects.
+# `type` drives the model flags: holiday | festival | exam | season
+# `expected_impact` is a qualitative prior used for the Insights page and as
+# a numeric feature (impact_weight). Dates for lunar festivals are the
+# officially notified dates where available and +/-1 day accurate otherwise.
+# `cities: []` means nationwide.
+events:
+  - {date: 2025-12-25, name: Christmas, type: holiday, impact_weight: 0.2, cities: []}
+  - {date: 2026-01-01, name: New Year's Day, type: holiday, impact_weight: 0.3, cities: []}
+  - {date: 2026-01-14, name: Makar Sankranti / Pongal, type: festival, impact_weight: 0.4, cities: [delhi, lucknow, pune, hyderabad, chennai, bengaluru]}
+  - {date: 2026-01-26, name: Republic Day, type: holiday, impact_weight: 0.3, cities: []}
+  - {date: 2026-02-15, name: Maha Shivaratri, type: festival, impact_weight: 0.3, cities: []}
+  - {date: 2026-02-16, name: CBSE board exams begin, type: exam, impact_weight: 0.1, cities: []}
+  - {date: 2026-03-03, name: Holi, type: festival, impact_weight: 0.6, cities: []}
+  - {date: 2026-03-20, name: Eid al-Fitr, type: festival, impact_weight: 0.4, cities: [delhi, hyderabad, lucknow, kolkata, mumbai]}
+  - {date: 2026-03-26, name: Ram Navami, type: festival, impact_weight: 0.2, cities: []}
+  - {date: 2026-04-03, name: Good Friday, type: holiday, impact_weight: 0.1, cities: []}
+  - {date: 2026-04-14, name: Tamil New Year / Baisakhi / Ambedkar Jayanti, type: festival, impact_weight: 0.3, cities: []}
+  - {date: 2026-05-01, name: May Day, type: holiday, impact_weight: 0.2, cities: [mumbai, kolkata, chennai, bengaluru]}
+  - {date: 2026-05-27, name: Eid al-Adha, type: festival, impact_weight: 0.3, cities: [delhi, hyderabad, lucknow, kolkata, mumbai]}
+  - {date: 2026-08-15, name: Independence Day, type: holiday, impact_weight: 0.3, cities: []}
+  - {date: 2026-08-28, name: Raksha Bandhan, type: festival, impact_weight: 0.2, cities: []}
+  - {date: 2026-09-04, name: Janmashtami, type: festival, impact_weight: 0.2, cities: []}
+  - {date: 2026-09-14, name: Ganesh Chaturthi, type: festival, impact_weight: 0.5, cities: [mumbai, pune, hyderabad]}
+  - {date: 2026-10-02, name: Gandhi Jayanti, type: holiday, impact_weight: 0.1, cities: []}
+  - {date: 2026-10-20, name: Dussehra, type: festival, impact_weight: 0.4, cities: []}
+  - {date: 2026-11-06, name: Dhanteras, type: festival, impact_weight: 0.5, cities: []}
+  - {date: 2026-11-08, name: Diwali, type: festival, impact_weight: 1.0, cities: []}
+  - {date: 2026-11-10, name: Bhai Dooj, type: festival, impact_weight: 0.3, cities: []}
+  - {date: 2026-11-15, name: Chhath Puja, type: festival, impact_weight: 0.5, cities: [delhi, lucknow, kolkata, mumbai]}
+  - {date: 2026-11-24, name: Guru Nanak Jayanti, type: festival, impact_weight: 0.2, cities: [delhi, pune]}
+
+# Multi-day seasonal effects (expanded into one row per day at ingest time).
+seasons:
+  - {start: 2026-10-01, end: 2026-11-30, name: Crop-residue burning season (NW India), type: season, impact_weight: 0.9, cities: [delhi, lucknow]}
+  - {start: 2025-12-15, end: 2026-01-31, name: Winter inversion season, type: season, impact_weight: 0.8, cities: [delhi, lucknow, kolkata]}
+  - {start: 2026-06-15, end: 2026-09-15, name: South-west monsoon (washout), type: season, impact_weight: -0.6, cities: [mumbai, pune, hyderabad, chennai, bengaluru, kolkata]}

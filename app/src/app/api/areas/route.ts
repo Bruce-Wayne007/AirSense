@@ -1,0 +1,14 @@
+import { getAreas, resolveCity } from "@/lib/queries";
+import { fail, ok } from "@/lib/api";
+
+export const revalidate = 120;
+
+export async function GET(request: Request) {
+  const { searchParams } = new URL(request.url);
+  try {
+    const city = await resolveCity(searchParams.get("city"));
+    return ok({ city, areas: await getAreas(city) }, 120);
+  } catch (e) {
+    return fail(e instanceof Error ? e.message : "Failed to load areas", 500);
+  }
+}
